@@ -13,3 +13,4 @@ console.log("Potencia (2^3):", math.power(2, 3));
 console.log("Raíz (16):", math.sqrt(16));
 console.log("División (10 / 2):", math.divide(10, 2));
 console.log("División segura (10 / 0):", math.divide(10, 0));
+// Preparando lanzamiento v1.0
